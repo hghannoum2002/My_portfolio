@@ -192,8 +192,6 @@ Passionnée par le développement et l'innovation, j'aime concevoir des applicat
                 <p>
                   Développement d'un moteur de planification automatique
                   proposant un ordonnancement optimisé des ordres de production.
-                  Mise en place d'outils de supervision capacitaire et d'aide
-                  à la saisie des commandes pour le service ADV.
                   Automatisation du traitement des données industrielles
                   et optimisation des processus de planification.
                 </p>
@@ -213,7 +211,7 @@ Passionnée par le développement et l'innovation, j'aime concevoir des applicat
               <div className="timeline-marker" />
               <div className="timeline-content">
                 <span className="timeline-type">STAGE DE RECHERCHE · 3 MOIS</span>
-                <h3>Projet de recherche</h3>
+                <h3>Stagiaire en développement logiciel</h3>
                 <p className="timeline-location">
                   École des Mines de Saint-Étienne · Avril 2025 – Juin 2025
                 </p>
@@ -231,6 +229,29 @@ Passionnée par le développement et l'innovation, j'aime concevoir des applicat
                   <span>STM32</span>
                   <span>Embedded C</span>
                   <span>Application mobile</span>
+                </div>
+              </div>
+            </article>
+
+            {/* TELEPATY */}
+            <article className="timeline-item">
+              <div className="timeline-date">2023</div>
+              <div className="timeline-marker" />
+              <div className="timeline-content">
+                <span className="timeline-type">STAGE · 6 MOIS</span>
+                <h3>Stagiaire en développement</h3>
+                <p className="timeline-location">
+                  Telepaty · Tripoli, Liban · Septembre 2023 – Aout 2024
+                </p>
+                <p>
+                  Participation au développement d’applications et de solutions logicielles utilisant React.js et C#.
+                  Collaboration au développement, aux tests et à la maintenance des applications.
+                </p>
+                <div className="chips">
+                  <span>ReactJs</span>
+                  <span>C#</span>
+                  <span>Unix</span>
+                  <span>Linux</span>
                 </div>
               </div>
             </article>
@@ -257,32 +278,6 @@ Passionnée par le développement et l'innovation, j'aime concevoir des applicat
                   <span>STM32</span>
                   <span>HackRF One</span>
                   <span>Communication radio</span>
-                </div>
-              </div>
-            </article>
-
-            {/* TELEPATY */}
-            <article className="timeline-item">
-              <div className="timeline-date">2023</div>
-              <div className="timeline-marker" />
-              <div className="timeline-content">
-                <span className="timeline-type">STAGE · 6 MOIS</span>
-                <h3>Stagiaire en développement</h3>
-                <p className="timeline-location">
-                  Telepaty · Tripoli, Liban · Juillet 2023 – Décembre 2023
-                </p>
-                <p>
-                  Développement d'un environnement de simulation numérique
-                  à l'aide de Python, C et Unix. Modélisation du comportement
-                  du système et participation à la conception d'un jumeau
-                  numérique.
-                </p>
-                <div className="chips">
-                  <span>Python</span>
-                  <span>C</span>
-                  <span>Unix</span>
-                  <span>Linux</span>
-                  <span>Jumeau numérique</span>
                 </div>
               </div>
             </article>
