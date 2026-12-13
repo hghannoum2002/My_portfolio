@@ -235,11 +235,11 @@ Passionnée par le développement et l'innovation, j'aime concevoir des applicat
 
             {/* TELEPATY */}
             <article className="timeline-item">
-              <div className="timeline-date">2023</div>
+              <div className="timeline-date">2024</div>
               <div className="timeline-marker" />
               <div className="timeline-content">
                 <span className="timeline-type">Alternance 1 an</span>
-                <h3>Stagiaire en développement</h3>
+                <h3>Stagiaire en développement full stack</h3>
                 <p className="timeline-location">
                   Telepaty · Tripoli, Liban · Septembre 2023 – Aout 2024
                 </p>
@@ -258,13 +258,13 @@ Passionnée par le développement et l'innovation, j'aime concevoir des applicat
 
             {/* AECENAR */}
             <article className="timeline-item">
-              <div className="timeline-date">2024</div>
+              <div className="timeline-date">2023</div>
               <div className="timeline-marker" />
               <div className="timeline-content">
                 <span className="timeline-type">STAGE · 3 MOIS</span>
                 <h3>Stagiaire en ingénierie système</h3>
                 <p className="timeline-location">
-                  Aecenar · Tripoli, Liban · Juin 2024 – Août 2024
+                  Aecenar · Tripoli, Liban · Juin 2023 – Août 2023
                 </p>
                 <p>
                   Connexion du HackRF One aux antennes et réalisation
