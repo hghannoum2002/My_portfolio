@@ -210,7 +210,7 @@ Passionnée par le développement et l'innovation, j'aime concevoir des applicat
               <div className="timeline-date">2025</div>
               <div className="timeline-marker" />
               <div className="timeline-content">
-                <span className="timeline-type">STAGE DE RECHERCHE · 3 MOIS</span>
+                <span className="timeline-type">STAGE · 3 MOIS</span>
                 <h3>Stagiaire en développement logiciel</h3>
                 <p className="timeline-location">
                   École des Mines de Saint-Étienne · Avril 2025 – Juin 2025
@@ -238,7 +238,7 @@ Passionnée par le développement et l'innovation, j'aime concevoir des applicat
               <div className="timeline-date">2023</div>
               <div className="timeline-marker" />
               <div className="timeline-content">
-                <span className="timeline-type">STAGE · 6 MOIS</span>
+                <span className="timeline-type">Alternance 1 an</span>
                 <h3>Stagiaire en développement</h3>
                 <p className="timeline-location">
                   Telepaty · Tripoli, Liban · Septembre 2023 – Aout 2024
