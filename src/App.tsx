@@ -29,8 +29,8 @@ const projects = [
   },
   {
     number: '04',
-    name: 'Applications Educative',
-    type: 'Application Desktop',
+    name: 'Application éducative',
+    type: 'APPLICATION DESKTOP',
     description: 'Développement d\'une application éducative en C# pour enseigner les sciences et les mathématiques aux enfants, avec des exercices interactifs et des activités pédagogiques adaptées.',
     tech: ['C#', 'XML'],
     link: 'https://github.com/hghannoum2002/Heroes_School'
@@ -64,6 +64,7 @@ function App() {
     <div className="site-shell">
 
       <header className="site-header">
+        <div className="header-inner wrap">
         <a className="brand" href="#home" onClick={closeMenu} aria-label="Halima, accueil">
           <span className="brand-mark">H</span>
           <span>halima<span className="brand-period">.</span></span>
@@ -87,6 +88,7 @@ function App() {
             Contact <span>↗</span>
           </a>
         </nav>
+        </div>
       </header>
 
       <main>
@@ -107,15 +109,19 @@ function App() {
               concrètes et utiles.
             </h1>
 
+            <p className="hero-lead">
+              Ingénieure diplômée des Mines de Saint-Étienne, je conçois des applications
+              web, des outils de données et des logiciels embarqués, du prototype à la mise en production.
+            </p>
 
-           
-            
+            <div className="hero-buttons">
+              <a className="btn-primary" href="#projects">Voir mes projets <span>→</span></a>
+              <a className="btn-outline" href="#contact">Me contacter</a>
+            </div>
           </div>
 
-          <div className="photo-placeholder hero-photo">
-
-            <img   src={`${import.meta.env.BASE_URL}photo1.jpg`} alt="Portrait de Halima" />
-
+          <div className="hero-photo">
+            <img src={`${import.meta.env.BASE_URL}photo1.jpg`} alt="Portrait de Halima" />
           </div>
         </section>
 
@@ -138,7 +144,7 @@ function App() {
           <div className="section-label">01 / À PROPOS</div>
 
           <div className="about-body">
-            <div className="photo-placeholder about-photo">
+            <div className="about-photo">
               <img src={`${import.meta.env.BASE_URL}photo2.jpg`} alt="Halima" />
             </div>
 
@@ -238,10 +244,10 @@ Passionnée par le développement et l'innovation, j'aime concevoir des applicat
               <div className="timeline-date">2024</div>
               <div className="timeline-marker" />
               <div className="timeline-content">
-                <span className="timeline-type">Alternance 1 an</span>
+                <span className="timeline-type">ALTERNANCE · 1 AN</span>
                 <h3>Stagiaire en développement full stack</h3>
                 <p className="timeline-location">
-                  Telepaty · Tripoli, Liban · Septembre 2023 – Aout 2024
+                  Telepaty · Tripoli, Liban · Septembre 2023 – Août 2024
                 </p>
                 <p>
                   Participation au développement d’applications et de solutions logicielles utilisant React.js et C#.
@@ -325,14 +331,12 @@ Passionnée par le développement et l'innovation, j'aime concevoir des applicat
           <div className="project-grid">
             {projects.map((p) => (
               <article className="project-card" key={p.number}>
-                <div className="project-visual">
+                <div className="project-top">
                   <span className="project-index">{p.number}</span>
-                  <span className="project-label">{p.type}</span>
+                  <span className="project-type">{p.type}</span>
                 </div>
 
-                <div className="project-card-content">
-                  <p className="project-type">{p.type}</p>
-                  <h3>{p.name}</h3>
+                <h3>{p.name}</h3>
                   <p className="project-desc">{p.description}</p>
 
                   <div className="chips">
@@ -349,7 +353,6 @@ Passionnée par le développement et l'innovation, j'aime concevoir des applicat
                   >
                     Voir le projet sur GitHub <span>↗</span>
                   </a>
-                </div>
               </article>
             ))}
           </div>
