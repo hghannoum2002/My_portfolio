@@ -1,75 +1,70 @@
-# React + TypeScript + Vite
+# Portfolio — Halima Ghannoum
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Mon site personnel : qui je suis, mes expériences, mes projets et comment me contacter.
 
-Currently, two official plugins are available:
+👉 **Voir le site : https://hghannoum2002.github.io/My_portfolio/**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Ingénieure diplômée de l'École des Mines de Saint-Étienne (double diplôme avec l'Université Libanaise), je travaille sur du développement web, de la donnée et de l'embarqué. Ce portfolio regroupe tout ça au même endroit.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Ce qu'on trouve sur le site
 
-## Expanding the ESLint configuration
+- **À propos** : mon parcours en quelques lignes
+- **Expérience** : mes stages et mon alternance (Portalp, Mines Saint-Étienne, Telepaty, Aecenar, Radicalx)
+- **Projets** : une sélection avec un lien vers chaque repo GitHub
+- **Compétences** : frontend, backend, données, outils
+- **Formation & langues**
+- **Contact** : email, LinkedIn, GitHub
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Le site est responsive : il s'adapte au téléphone, avec un menu mobile.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Technologies
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- [React](https://react.dev) + [TypeScript](https://www.typescriptlang.org)
+- [Vite](https://vite.dev) pour le développement et le build
+- CSS écrit à la main, sans framework
+- Déploiement sur **GitHub Pages** avec [gh-pages](https://www.npmjs.com/package/gh-pages)
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Lancer le projet en local
 
+Il faut [Node.js](https://nodejs.org) installé.
+
+```bash
+git clone https://github.com/hghannoum2002/My_portfolio.git
+cd My_portfolio
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Ensuite ouvrir l'adresse affichée dans le terminal (en général `http://localhost:5173/My_portfolio/`).
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Mettre le site à jour
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run deploy
+```
+
+Cette commande fait le build puis publie le dossier `dist/` sur la branche `gh-pages`. Le site en ligne se met à jour au bout d'une minute environ.
+
+## Structure
 
 ```
+My_portfolio/
+├── public/          # photos et favicon
+├── src/
+│   ├── App.tsx      # le contenu du site (sections, projets, expériences)
+│   ├── App.css      # tout le style
+│   ├── index.css    # reset de base
+│   └── main.tsx     # point d'entrée React
+├── index.html
+└── vite.config.ts   # base: '/My_portfolio/' pour GitHub Pages
+```
+
+Pour ajouter un projet, il suffit de compléter le tableau `projects` au début de `src/App.tsx`.
+
+## Contact
+
+- 📧 gghannoum.halima@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/halima-ghannoum/)
+- 🐙 [GitHub](https://github.com/hghannoum2002)
